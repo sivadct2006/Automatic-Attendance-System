@@ -1,0 +1,34 @@
+{
+    "students": {
+        "717825P702": {
+            "password": "a0c174fb926c9898$53c8ab7d6751332c04824c9a40175a28d10abe218dd85e7efc4d8407b5471211",
+            "name": ""
+        },
+        "717825P705": {
+            "password": "256db4bfa95d9f1f$82c1d284d39ee19e6d181d547e250f792cd5c91c5895e09c78ccb8c1641afd06",
+            "name": ""
+        },
+        "717825P505": {
+            "password": "7447661f3f6a03dd$3fa3c16839585c46fe14a970d98c3db3e05175d961c3496724833f57ce3db584",
+            "name": "DEEPAN R"
+        },
+        "717825P701": {
+            "password": "cf302069e23b3de1$b1da9c1ac51fbbc0b727f8d6d3ba2efe0d39e24fd53bf5ceb8e3c3a82b3a313a",
+            "name": "NAGARJUN"
+        },
+        "717825P601": {
+            "password": "2091a37fb8f1f943$a494464b19979f7a86cffb6012cd1b4180eb4b5f35fe9ffcc90f0b0c99189c4d",
+            "name": "GIRI K"
+        }
+    },
+    "faculty": {
+        "faculty": {
+            "password": "8ceb477820230808$ac2017e04a860955bd10d8b1db38531cd4915002edbb1072e9b64f2322c06e1e",
+            "name": "Demo Faculty"
+        },
+        "SURIYA": {
+            "password": "425e05f18c499250$ee406e1cc48634183424d75dcceff1b030762fbb796f13590d3e786f2e13a8d5",
+            "name": "SURIYA"
+        }
+    }
+}
