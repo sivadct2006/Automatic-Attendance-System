@@ -7,4 +7,4 @@ venv/
 Attendance.csv
 encodings.json
 Roll_Numbers.json
-student_names.json
+student_names.jsongit
